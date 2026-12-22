@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shirin Ata — Graphic Designer</title>
-<meta name="description" content="Graphic design portfolio: brand identity, campaigns, packaging and motion.">
+<title>Shirin Ata — Graphic Designer &amp; Art Director</title>
+<meta name="description" content="Shirin Ata, Graphic Designer and Art Director: branding, digital campaigns, motion and event design.">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{--bg:#0d0d0f;--ink:#f3f1ec;--muted:#a19e97;--accent:#c8ff3d;--card:#1a1a1e}
@@ -33,6 +33,11 @@
   .tag{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.1em}
   article p,#about p{color:var(--muted)}
   #about p{max-width:680px;font-size:22px}
+  .job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:8px 24px;padding:24px 0;border-top:1px solid var(--card)}
+  .job h3{margin:0;font-size:20px}
+  .job p,.job span{color:var(--muted)}
+  #about h3{font-size:18px;margin-top:32px}
+  @media (max-width:640px){.job{grid-template-columns:1fr}}
   footer{margin-top:100px;padding:60px 0;border-top:1px solid var(--muted)}
   .mail{font-size:clamp(24px,5vw,60px);font-weight:700;overflow-wrap:anywhere}
   @supports (animation-timeline:view()){
@@ -47,56 +52,69 @@
 
 <nav>
   <strong>Shirin Ata</strong>
-  <div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  <div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></div>
 </nav>
 
 <header>
-  <h1>Design that<br>gets <em>noticed.</em></h1>
-  <p>Graphic designer working on brand identity, campaigns, packaging and motion. Open to roles in the Netherlands and Europe.</p>
+  <h1>Ideas made<br><em>visible.</em></h1>
+  <p>I'm Shirin Ata, a Graphic Designer and Art Director with 10+ years of international experience in branding, digital campaigns, motion and event design. Based in Istanbul, open to opportunities in the Netherlands and Europe.</p>
 </header>
 
 <section id="work">
   <h2>Selected work</h2>
   <div class="filters">
     <button data-f="all" aria-pressed="true">All</button>
-    <button data-f="brand" aria-pressed="false">Brand</button>
-    <button data-f="campaign" aria-pressed="false">Campaign</button>
-    <button data-f="packaging" aria-pressed="false">Packaging</button>
+    <button data-f="campaign" aria-pressed="false">Campaigns</button>
+    <button data-f="digital" aria-pressed="false">Digital &amp; UX</button>
     <button data-f="motion" aria-pressed="false">Motion</button>
+    <button data-f="brand" aria-pressed="false">Brand</button>
   </div>
   <div class="grid">
     <!-- To add a project, copy one <article>. data-c sets its category. -->
-    <article data-c="brand">
-      <div class="thumb"><img src="images/project1.webp" alt="Project 1" onerror="this.remove()"></div>
-      <h3>Project name</h3><div class="tag">Brand identity</div>
-      <p>Problem, idea and result in two or three lines.</p>
-    </article>
     <article data-c="campaign">
-      <div class="thumb"><img src="images/project2.webp" alt="Project 2" onerror="this.remove()"></div>
-      <h3>Project name</h3><div class="tag">Campaign</div>
-      <p>Problem, idea and result in two or three lines.</p>
+      <div class="thumb"><img src="images/project1.webp" alt="Cause-driven campaigns" onerror="this.remove()"></div>
+      <h3>Cause-driven campaigns</h3><div class="tag">Art direction</div>
+      <p>Creative strategy and design execution for major campaigns with UNICEF, WWF and UNHCR at SalesWorks.</p>
     </article>
-    <article data-c="packaging">
-      <div class="thumb"><img src="images/project3.webp" alt="Project 3" onerror="this.remove()"></div>
-      <h3>Project name</h3><div class="tag">Packaging</div>
-      <p>Problem, idea and result in two or three lines.</p>
+    <article data-c="digital">
+      <div class="thumb"><img src="images/project2.webp" alt="Digital experiences" onerror="this.remove()"></div>
+      <h3>Digital experiences</h3><div class="tag">UX/UI &amp; branding</div>
+      <p>UX/UI and branding work for clients including Walmart, DoorDash and Husqvarna.</p>
     </article>
     <article data-c="motion">
-      <div class="thumb"><img src="images/project4.webp" alt="Project 4" onerror="this.remove()"></div>
-      <h3>Project name</h3><div class="tag">Motion</div>
-      <p>Problem, idea and result in two or three lines.</p>
+      <div class="thumb"><img src="images/project3.webp" alt="Animated ads" onerror="this.remove()"></div>
+      <h3>Animated ads</h3><div class="tag">Motion &amp; video</div>
+      <p>Animated ads and commercial videos for lifestyle and entertainment clients, made in After Effects and Premiere Pro.</p>
+    </article>
+    <article data-c="brand">
+      <div class="thumb"><img src="images/project4.webp" alt="Asia School of Business" onerror="this.remove()"></div>
+      <h3>Asia School of Business</h3><div class="tag">Brand &amp; marketing</div>
+      <p>Marketing collateral and digital ads for admissions and corporate campaigns, keeping the brand consistent.</p>
     </article>
   </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job"><span>2024 – Present</span><div><h3>Graphic Designer · Independent, remote</h3><p>UX/UI, branding, animated video and social content for clients in Canada, the USA and worldwide.</p></div></div>
+  <div class="job"><span>2020 – 2024</span><div><h3>Graphic Designer · Jive PR &amp; Digital, remote</h3><p>Illustration, social content, digital ads, brand guidelines, event materials and motion.</p></div></div>
+  <div class="job"><span>2017 – 2020</span><div><h3>Art Director · SalesWorks, Kuala Lumpur</h3><p>Led a team of designers and streamlined workflows, reducing production time by 25%.</p></div></div>
+  <div class="job"><span>2016 – 2017</span><div><h3>Senior Graphic Designer · Asia School of Business</h3><p>Brand guardian for admissions and corporate communications.</p></div></div>
+  <div class="job"><span>2013 – 2015</span><div><h3>In-house Graphic Designer · Independent Data Services</h3><p>Corporate identity, trade show and marketing materials.</p></div></div>
 </section>
 
 <section id="about">
   <h2>About</h2>
-  <p>Write a short introduction: experience, strengths, tools and languages.</p>
+  <p>With a background in architecture, visual communication and a Master of Communication, I combine structure with storytelling, taking projects from concept to final rollout across screen, print and events.</p>
+  <h3>Skills</h3>
+  <p>Branding &amp; visual identity · UX/UI (Figma, Adobe XD) · Digital campaigns · Motion &amp; video · Social media · Event &amp; exhibition design · Project &amp; client leadership</p>
+  <h3>Education</h3>
+  <p>Master of Communication (2019) and Bachelor's in Professional Design, Visual Communication (2014), Limkokwing University, Malaysia</p>
 </section>
 
 <footer id="contact">
   <p>Let's work together</p>
-  <a class="mail" href="mailto:your@email.com">your@email.com</a>
+  <a class="mail" href="mailto:shirinata63@gmail.com">shirinata63@gmail.com</a>
   <p><a href="cv.pdf">Download CV ↓</a></p>
 </footer>
 
